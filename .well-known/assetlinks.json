@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.siva.verification",
+      "sha256_cert_fingerprints": [
+        "E6:72:2A:73:AD:E1:42:BB:9E:3E:83:A9:6F:3F:CC:52:26:59:5D:0E:2A:B6:F6:1A:E9:18:8D:35:11:7A:5F:4B"
+      ]
+    }
+  }
+]
